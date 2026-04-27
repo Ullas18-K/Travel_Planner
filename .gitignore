@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Generated outputs
+outputs/
+
+# Documentation/notes (temporary files)
+*_FIX.md
+*_NOTES.md
+IMPLEMENTATION_NOTES.md
+PARSING_FIX.md
+SYNTHESIS_FIX.md
+QUOTA_OPTIMIZATION.md
+FINAL_FIXES.md
+FIX_APPLIED.md
+GEMINI_API_NOTES.md
+MCP_FIX.md
+
+# Test files
+test-gemini.js
+list-models.js
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
